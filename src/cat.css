@@ -1,0 +1,8 @@
+/* categ:hover{
+    background-color: red;
+} */
+
+ .categ:hover{
+    background-color: rgb(238, 60, 60);
+    color: white;
+ }
